@@ -1,0 +1,8 @@
+# Armazenamento local (arquivos enviados + banco SQLite)
+storage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
